@@ -24,4 +24,4 @@ Die Windows-Dateien sind mit einem selbst ausgestellten Zertifikat signiert („
 
 ## Lizenz
 
-MIT. Der Quellcode liegt in einem privaten Repository.
+Alle Rechte vorbehalten, siehe [LICENSE](LICENSE). Weitergabe der Installationsdateien nur mit Erlaubnis. Der Quellcode liegt in einem privaten Repository.
